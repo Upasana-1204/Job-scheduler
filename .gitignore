@@ -1,0 +1,30 @@
+# Node
+node_modules/
+
+# Environment
+.env
+.env.*
+
+# Prisma
+prisma/dev.db
+
+# Logs
+logs/
+*.log
+
+# Build
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+postgres-data/
+
+# npm
+npm-debug.log*
