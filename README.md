@@ -1,5 +1,4 @@
 # Distributed Job Scheduler
-
 A production-inspired distributed job scheduling platform that processes background tasks reliably using **PostgreSQL**, **independent workers**, and a **real-time dashboard**.
 
 ---
